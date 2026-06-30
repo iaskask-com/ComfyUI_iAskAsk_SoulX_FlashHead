@@ -2,6 +2,7 @@
 
 [![iAskAsk](https://img.shields.io/badge/iAskAsk-Provider-8A2BE2)](http://iaskask.com/)
 [![SoulX-FlashHead](https://img.shields.io/badge/SoulX--FlashHead-1.3B-blue)](https://github.com/Soul-AILab/SoulX-FlashHead)
+[![中文](https://img.shields.io/badge/Lang-中文-green)](README_cn.md)
 
 ComfyUI custom nodes for [SoulX-FlashHead](https://github.com/Soul-AILab/SoulX-FlashHead) — generate talking head videos from a reference image and driving audio.
 
@@ -26,8 +27,6 @@ pip install -r requirements.txt
 ```
 
 Key dependencies: `optimum-quanto`, `diffusers`, `transformers`, `librosa`, `imageio-ffmpeg`, `av`, `mediapipe`, `loguru`.
-
-> **Note**: Requires `ffmpeg` in PATH for final video encoding (audio + video muxing).
 
 ## Setup
 
@@ -96,7 +95,18 @@ Sample files are included in `assets/` for quick testing:
 - `girl_001_voice.wav` — driving audio
 - `girl_001_out.mp4` — sample output
 
+## Testing Notes
+
+Manual testing by the author:
+- Launch ComfyUI, fix width & height to **512×512** (recommended)
+- The test can run continuously for **1+ minutes** of generation without issues
+
 ## Acknowledgements
 
 - [SoulX-FlashHead](https://github.com/Soul-AILab/SoulX-FlashHead) — core model and inference pipeline
 - [iAskAsk](http://iaskask.com/) — ComfyUI integration provider
+
+## Development
+
+This project was built completely using [opencode](https://opencode.ai) — an AI coding tool — with the **DeepSeek V4 Flash Free** model (truly free, via opencode zen).  
+Developer contributed debugging assistance during development.
