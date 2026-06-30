@@ -1,13 +1,14 @@
-# ComfyUI_iAskAsk_Local_FlashHead
+# ComfyUI_iAskAsk_SOULX_FlashHead
 
 ComfyUI custom nodes for [SoulX-FlashHead](https://github.com/Soul-AILab/SoulX-FlashHead) — generate talking head videos from a reference image and audio.
+
+![alt text](assets/workflow.png)
 
 ## Nodes
 
 ### iAskAsk Local SoulX FlashHead Loader
 Loads the FlashHead pipeline with optional custom model paths.
 
-![alt text](assets/workflow.png)
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
@@ -35,3 +36,5 @@ ComfyUI/custom_nodes/
 ```
 
 This plugin shares the `flash_head` module from https://github.com/Soul-AILab/SoulX-FlashHead
+
+http://iaskask.com/
