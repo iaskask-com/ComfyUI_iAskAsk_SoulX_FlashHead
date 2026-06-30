@@ -4,7 +4,7 @@ ComfyUI custom nodes for [SoulX-FlashHead](https://github.com/Soul-AILab/SoulX-F
 
 ## Nodes
 
-### iAskAsk Local FlashHead Loader
+### iAskAsk Local SoulX FlashHead Loader
 Loads the FlashHead pipeline with optional custom model paths.
 
 ![alt text](assets/workflow.png)
